@@ -1,0 +1,35 @@
+{
+  "profile": {
+    "name": "Thatchina moorthi",
+    "jobTitle": "Web Developer",
+    "location": "Theni, India",
+    "bio": "Future Entrepreneur | Future Startup Founder 🚀 | Web Developer & Creative BuilderVibe Coder | Exploring AI & Digital Innovation .",
+    "linkedin": "https://www.linkedin.com/in/thatchinamoorthiopto01",
+    "instagram": "https://www.instagram.com/thatchina_opto?utm_source=qr&igsh=MXEyemY1NHVudmhjcQ==",
+    "github": "https://github.com/thatchinamoorthiopto-svg",
+    "photo": "profile.jpg"
+  },
+  "projects": [
+    {
+      "title": "Universal Image Converter",
+      "description": "High-performance, client-side batch image processor supporting multiple formats (PNG, JPG, WEBP, AVIF, SVG, BMP) with resolution scaling and premium UI.",
+      "link": "https://image-converter.thatchina.studio",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fimage-converter.thatchina.studio?w=900",
+      "tags": ["HTML5", "TailwindCSS", "JS", "Canvas", "Batch Processing"]
+    },
+    {
+      "title": "OptoRecord Clinical Suite",
+      "description": "Comprehensive ophthalmic diagnostic suite featuring visual acuity, color vision, Amsler grid tests, and detailed clinical report generation.",
+      "link": "https://optorecord.thatchina.studio",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Foptorecord.thatchina.studio?w=900",
+      "tags": ["Web Apps", "UI/UX", "Clinical Tools", "PDF Export"]
+    },
+    {
+      "title": "Rathnaa Sweets & Snacks",
+      "description": "Luxury e-commerce storefront for sweets & snacks featuring optimized asset loading, fluid menus, and seamless WhatsApp-based ordering.",
+      "link": "https://rathnaa-sweets.thatchina.studio",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Frathnaa-sweets.thatchina.studio?w=900",
+      "tags": ["E-commerce", "WhatsApp API", "Tailored CSS", "Luxury Design"]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thatchina.Studio | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="main-bg">
+
+    <!-- ─── NAVBAR ─── -->
+    <nav class="navbar">
+        <div
+            style="max-width:1200px; margin:0 auto; padding:0 28px; display:flex; align-items:center; justify-content:space-between; height:64px;">
+            <a href="index.html"
+                style="display:flex; align-items:center; gap:12px; text-decoration:none; color:inherit;">
+                <img src="logo.png" alt="Logo" style="width:36px; height:36px; border-radius:10px;">
+                <span
+                    style="font-family:'Syne',sans-serif; font-size:18px; font-weight:700; letter-spacing:-0.02em;">Thatchina<span
+                        style="color:var(--accent-cyan);">.Studio</span></span>
+            </a>
+            <div style="display:flex; align-items:center; gap:32px;">
+                <div style="display:flex; gap:28px; align-items:center;">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="#projects" class="nav-link">Websites</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div style="display:flex; align-items:center; gap:10px;">
+
+                    <a href="admin.html" class="btn-secondary" style="padding:9px 18px; font-size:13px; gap:7px;">
+                        <i class="fas fa-sliders"></i> Admin
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ─── HERO ─── -->
+    <div style="max-width:1200px; margin:0 auto; padding:0 28px;">
+        <section
+            style="padding-top:120px; padding-bottom:80px; display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center;">
+            <div class="fade-up">
+                <div class="tag tag-cyan" style="margin-bottom:20px;">
+                    <span
+                        style="width:6px; height:6px; border-radius:50%; background:var(--accent-cyan); display:inline-block;"></span>
+                    Available for work
+                </div>
+                <h1 id="hero-name"
+                    style="font-size:clamp(44px, 5vw, 72px); font-weight:800; margin-bottom:16px; line-height:1.05;">
+                    Thatchina<br><span class="text-gradient">Moorthi</span>
+                </h1>
+                <p id="hero-title"
+                    style="font-size:18px; color:var(--text-muted); margin-bottom:12px; font-weight:400;">Vibe Developer
+                    &amp; UI Creator</p>
+                <p id="profile-bio"
+                    style="font-size:16px; color:var(--text-muted); line-height:1.75; max-width:480px; margin-bottom:36px;">
+                </p>
+
+                <div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom:40px;">
+                    <a href="contact.html" class="btn-primary">
+                        Let's Work Together <i class="fas fa-arrow-right" style="font-size:12px;"></i>
+                    </a>
+                    <a href="#projects" class="btn-secondary">View Projects</a>
+                </div>
+
+                <div style="display:flex; gap:16px; flex-wrap:wrap;">
+                    <a id="linkedin-link" href="#" target="_blank" class="btn-ghost" style="padding:10px 16px;">
+                        <i class="fab fa-linkedin" style="font-size:16px;"></i> LinkedIn
+                    </a>
+                    <a id="instagram-link" href="#" target="_blank" class="btn-ghost" style="padding:10px 16px;">
+                        <i class="fab fa-instagram" style="font-size:16px;"></i> Instagram
+                    </a>
+                    <a id="github-link" href="#" target="_blank" class="btn-ghost" style="padding:10px 16px;">
+                        <i class="fab fa-github" style="font-size:16px;"></i> GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="fade-up"
+                style="animation-delay:0.15s; display:flex; justify-content:center; align-items:center;">
+                <div style="position:relative;">
+                    <!-- Glowing rings -->
+                    <div
+                        style="position:absolute; inset:-24px; border-radius:50%; background:conic-gradient(from 0deg, var(--accent-cyan), var(--accent-violet), var(--accent-rose), var(--accent-cyan)); opacity:0.15; filter:blur(20px); animation:spin 8s linear infinite;">
+                    </div>
+                    <div
+                        style="position:absolute; inset:-8px; border-radius:40px; border:1px solid rgba(0,212,255,0.2);">
+                    </div>
+                    <div
+                        style="width:300px; height:340px; border-radius:36px; overflow:hidden; border:2px solid rgba(255,255,255,0.1); position:relative; z-index:1; box-shadow:0 24px 80px rgba(0,0,0,0.5);">
+                        <img id="hero-profile-img" src="profile.jpg" alt="Profile"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <!-- Floating badge -->
+                    <div class="glass"
+                        style="position:absolute; bottom:-20px; right:-28px; padding:12px 18px; border-radius:16px; display:flex; align-items:center; gap:10px; z-index:2;">
+                        <div
+                            style="width:36px; height:36px; border-radius:10px; background:linear-gradient(135deg,var(--accent-cyan),var(--accent-violet)); display:flex; align-items:center; justify-content:center; font-size:16px;">
+                            ⚡</div>
+                        <div>
+                            <div style="font-size:13px; font-weight:700; font-family:'Syne',sans-serif;">Vibe Builds
+                            </div>
+                            <div style="font-size:11px; color:var(--text-muted);">Fast launches</div>
+                        </div>
+                    </div>
+                    <!-- Projects badge -->
+                    <div class="glass"
+                        style="position:absolute; top:-16px; left:-28px; padding:12px 18px; border-radius:16px; display:flex; align-items:center; gap:10px; z-index:2;">
+                        <div
+                            style="width:36px; height:36px; border-radius:10px; background:linear-gradient(135deg,var(--accent-violet),var(--accent-rose)); display:flex; align-items:center; justify-content:center; font-size:16px;">
+                            🚀</div>
+                        <div>
+                            <div style="font-size:13px; font-weight:700; font-family:'Syne',sans-serif;">Live Ideas
+                            </div>
+                            <div style="font-size:11px; color:var(--text-muted);">Built quickly</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─── PROJECTS PREVIEW ─── -->
+        <section id="projects" style="padding:44px 0 72px; scroll-margin-top:96px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:40px;">
+                <div>
+                    <h2 style="font-size:clamp(24px,3vw,38px); font-weight:800;">Featured Projects</h2>
+                    <p style="color:var(--text-muted); margin-top:6px;">Click Websites to jump here and see my work</p>
+                </div>
+                <a href="#projects" class="btn-secondary">
+                    You are here <i class="fas fa-arrow-down" style="font-size:12px;"></i>
+                </a>
+            </div>
+            <div id="websites-grid" style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px;"></div>
+        </section>
+    </div>
+
+    <!-- ─── FEATURES ─── -->
+    <section style="padding:28px 0 100px;">
+        <div style="text-align:center; margin-bottom:52px;" class="fade-up">
+            <div class="tag tag-violet" style="margin-bottom:16px;">How I build</div>
+            <h2 style="font-size:clamp(28px,3vw,42px); font-weight:800;">Vibe Developer Toolkit</h2>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:20px;" id="features-grid">
+            <div class="feature-card fade-up">
+                <div class="feature-icon" style="background:rgba(0,212,255,0.1); color:var(--accent-cyan);">✦</div>
+                <h3 style="font-size:18px; font-weight:700; margin-bottom:10px;">Vibe UI Design</h3>
+                <p style="color:var(--text-muted); font-size:14px; line-height:1.7;">Turning ideas into clean, modern
+                    screens with strong visual direction and smooth flow.</p>
+                <div style="margin-top:20px; display:flex; flex-wrap:wrap; gap:6px;">
+                    <span class="skill-pill">Prompting</span><span class="skill-pill">UI Taste</span><span
+                        class="skill-pill">CSS</span>
+                </div>
+            </div>
+            <div class="feature-card fade-up">
+                <div class="feature-icon" style="background:rgba(124,58,237,0.1); color:#a78bfa;">⚡</div>
+                <h3 style="font-size:18px; font-weight:700; margin-bottom:10px;">AI-Assisted Builds</h3>
+                <p style="color:var(--text-muted); font-size:14px; line-height:1.7;">Using AI tools, design sense, and
+                    quick iteration to shape websites from rough idea to working page.</p>
+                <div style="margin-top:20px; display:flex; flex-wrap:wrap; gap:6px;">
+                    <span class="skill-pill">AI Tools</span><span class="skill-pill">HTML</span><span
+                        class="skill-pill">JavaScript</span>
+                </div>
+            </div>
+            <div class="feature-card fade-up">
+                <div class="feature-icon" style="background:rgba(16,185,129,0.1); color:var(--accent-emerald);">🔧</div>
+                <h3 style="font-size:18px; font-weight:700; margin-bottom:10px;">Website Launch Flow</h3>
+                <p style="color:var(--text-muted); font-size:14px; line-height:1.7;">Building landing pages, portfolios,
+                    and project showcases that look polished and are easy to update.</p>
+                <div style="margin-top:20px; display:flex; flex-wrap:wrap; gap:6px;">
+                    <span class="skill-pill">Landing Pages</span><span class="skill-pill">Portfolios</span><span
+                        class="skill-pill">Launch</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer style="border-top:1px solid var(--glass-border); padding:40px 28px; text-align:center;">
+        <div
+            style="max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;">
+            <span style="font-family:'Syne',sans-serif; font-weight:700; color:var(--text-muted); font-size:14px;">©
+                2026 <span style="color:var(--accent-cyan);">Thatchina.Studio</span></span>
+            <span style="color:var(--text-dim); font-size:13px;">Crafted with ♥ in Theni, India</span>
+            <div style="display:flex; gap:16px;">
+                <a href="contact.html"
+                    style="color:var(--text-muted); font-size:13px; text-decoration:none; hover:color:var(--accent-cyan);">Contact</a>
+                <a href="admin.html" style="color:var(--text-muted); font-size:13px; text-decoration:none;">Admin</a>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @media (max-width: 768px) {
+            section {
+                grid-template-columns: 1fr !important;
+            }
+
+            #features-grid {
+                grid-template-columns: 1fr !important;
+            }
+
+            #websites-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+
+    <script src="main.js?v=preview-fix-2"></script>
+    <script>
+        function renderFeatured() {
+            window.normalizeProjectImages();
+            const { projects } = window.loadData();
+            const grid = document.getElementById('websites-grid');
+            if (!projects.length) {
+                grid.innerHTML = `<div class="glass-card" style="grid-column:1/-1; padding:60px; text-align:center; opacity:0.6;">
+                    <p style="font-size:16px;">No projects yet — add some in the Admin panel.</p>
+                </div>`;
+                return;
+            }
+            grid.innerHTML = projects.slice(0, 3).map(p => `
+                <div class="project-card fade-up">
+                    <div style="overflow:hidden; height:200px;">
+                        <img src="${p.image}" style="width:100%; height:100%; object-fit:cover;" alt="${p.title}" onerror="handleProjectImageError(this)">
+                    </div>
+                    <div class="card-body">
+                        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
+                            <h3 style="font-size:18px; font-weight:700; font-family:'Syne',sans-serif;">${p.title}</h3>
+                            <span class="tag tag-cyan" style="font-size:10px;">Live</span>
+                        </div>
+                        <p style="color:var(--text-muted); font-size:14px; line-height:1.65; margin-bottom:16px; flex:1;">${p.description}</p>
+                        <div class="project-url-row">
+                            <i class="fas fa-link" style="color:var(--accent-cyan); font-size:11px; flex-shrink:0;"></i>
+                            <span class="project-url-text">${p.link}</span>
+                            <button class="copy-btn" onclick="copyToClipboard('${p.link}', this)" title="Copy URL">
+                                <i class="fas fa-copy"></i> Copy
+                            </button>
+                        </div>
+                        <a href="${p.link}" target="_blank" class="btn-primary" style="margin-top:12px; width:100%; justify-content:center;">
+                            Preview Project <i class="fas fa-external-link-alt" style="font-size:11px;"></i>
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+        }
+        window.onload = () => { loadProfileToPage(); renderFeatured(); };
+    </script>
+</body>
+
+</html>
